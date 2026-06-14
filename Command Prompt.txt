@@ -1,0 +1,1207 @@
+Microsoft Windows [Version 10.0.26200.8457]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\user>cd desktop
+
+C:\Users\user\Desktop>cd moodsyncAI2
+
+C:\Users\user\Desktop\moodsyncAI2>python -m venv venv
+
+C:\Users\user\Desktop\moodsyncAI2>
+C:\Users\user\Desktop\moodsyncAI2>venv\Scripts\activate
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>pip install -r requirements.txt
+Collecting Flask==3.1.1 (from -r requirements.txt (line 1))
+  Downloading flask-3.1.1-py3-none-any.whl.metadata (3.0 kB)
+Collecting deepface (from -r requirements.txt (line 2))
+  Using cached deepface-0.0.100-py3-none-any.whl.metadata (33 kB)
+Collecting opencv-python (from -r requirements.txt (line 3))
+  Using cached opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20kB)
+Collecting numpy (from -r requirements.txt (line 4))
+  Downloading numpy-2.4.6-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting Pillow (from -r requirements.txt (line 5))
+  Using cached pillow-12.2.0-cp313-cp313-win_amd64.whl.metadata (9.0 kB)
+Collecting tensorflow (from -r requirements.txt (line 6))
+  Using cached tensorflow-2.21.0-cp313-cp313-win_amd64.whl.metadata (4.5 kB)
+Collecting tf-keras (from -r requirements.txt (line 7))
+  Downloading tf_keras-2.21.0-py3-none-any.whl.metadata (1.8 kB)
+Collecting blinker>=1.9.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Downloading click-8.4.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached markupsafe-3.0.3-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Collecting werkzeug>=3.1.0 (from Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached werkzeug-3.1.8-py3-none-any.whl.metadata (4.0 kB)
+Collecting requests>=2.27.1 (from deepface->-r requirements.txt (line 2))
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting pandas>=0.23.4 (from deepface->-r requirements.txt (line 2))
+  Using cached pandas-3.0.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting gdown>=3.10.1 (from deepface->-r requirements.txt (line 2))
+  Downloading gdown-6.1.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting tqdm>=4.30.0 (from deepface->-r requirements.txt (line 2))
+  Using cached tqdm-4.67.3-py3-none-any.whl.metadata (57 kB)
+Collecting keras>=2.2.0 (from deepface->-r requirements.txt (line 2))
+  Using cached keras-3.14.1-py3-none-any.whl.metadata (6.3 kB)
+Collecting flask-cors>=4.0.1 (from deepface->-r requirements.txt (line 2))
+  Using cached flask_cors-6.0.2-py3-none-any.whl.metadata (5.3 kB)
+Collecting mtcnn>=0.1.0 (from deepface->-r requirements.txt (line 2))
+  Using cached mtcnn-1.0.0-py3-none-any.whl.metadata (5.8 kB)
+Collecting retina-face>=0.0.14 (from deepface->-r requirements.txt (line 2))
+  Downloading retina_face-0.0.18-py3-none-any.whl.metadata (8.7 kB)
+Collecting fire>=0.4.0 (from deepface->-r requirements.txt (line 2))
+  Using cached fire-0.7.1-py3-none-any.whl.metadata (5.8 kB)
+Collecting gunicorn>=20.1.0 (from deepface->-r requirements.txt (line 2))
+  Using cached gunicorn-26.0.0-py3-none-any.whl.metadata (5.4 kB)
+Collecting lightphe>=0.0.15 (from deepface->-r requirements.txt (line 2))
+  Using cached lightphe-0.0.25-py3-none-any.whl.metadata (14 kB)
+Collecting lightdsa>=0.0.3 (from deepface->-r requirements.txt (line 2))
+  Using cached lightdsa-0.0.3-py3-none-any.whl.metadata (7.3 kB)
+Collecting python-dotenv>=1.0.1 (from deepface->-r requirements.txt (line 2))
+  Using cached python_dotenv-1.2.2-py3-none-any.whl.metadata (27 kB)
+Collecting absl-py>=1.0.0 (from tensorflow->-r requirements.txt (line 6))
+  Using cached absl_py-2.4.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting astunparse>=1.6.0 (from tensorflow->-r requirements.txt (line 6))
+  Using cached astunparse-1.6.3-py2.py3-none-any.whl.metadata (4.4 kB)
+Collecting flatbuffers>=25.9.23 (from tensorflow->-r requirements.txt (line6))
+  Using cached flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+Collecting gast!=0.5.0,!=0.5.1,!=0.5.2,>=0.2.1 (from tensorflow->-r requirements.txt (line 6))
+  Using cached gast-0.7.0-py3-none-any.whl.metadata (1.5 kB)
+Collecting google_pasta>=0.1.1 (from tensorflow->-r requirements.txt (line 6))
+  Using cached google_pasta-0.2.0-py3-none-any.whl.metadata (814 bytes)
+Collecting libclang>=13.0.0 (from tensorflow->-r requirements.txt (line 6))
+  Using cached libclang-18.1.1-py2.py3-none-win_amd64.whl.metadata (5.3 kB)
+Collecting opt_einsum>=2.3.2 (from tensorflow->-r requirements.txt (line 6))
+  Using cached opt_einsum-3.4.0-py3-none-any.whl.metadata (6.3 kB)
+Collecting packaging (from tensorflow->-r requirements.txt (line 6))
+  Using cached packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting protobuf<8.0.0,>=6.31.1 (from tensorflow->-r requirements.txt (line 6))
+  Downloading protobuf-7.35.0-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+Collecting setuptools (from tensorflow->-r requirements.txt (line 6))
+  Using cached setuptools-82.0.1-py3-none-any.whl.metadata (6.5 kB)
+Collecting six>=1.12.0 (from tensorflow->-r requirements.txt (line 6))
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting termcolor>=1.1.0 (from tensorflow->-r requirements.txt (line 6))
+  Using cached termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting typing_extensions>=3.6.6 (from tensorflow->-r requirements.txt (line 6))
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting wrapt>=1.11.0 (from tensorflow->-r requirements.txt (line 6))
+  Downloading wrapt-2.2.1-cp313-cp313-win_amd64.whl.metadata (7.6 kB)
+Collecting grpcio<2.0,>=1.24.3 (from tensorflow->-r requirements.txt (line 6))
+  Downloading grpcio-1.81.0-cp313-cp313-win_amd64.whl.metadata (3.8 kB)
+Collecting h5py<3.15.0,>=3.11.0 (from tensorflow->-r requirements.txt (line6))
+  Using cached h5py-3.14.0-cp313-cp313-win_amd64.whl.metadata (2.7 kB)
+Collecting ml_dtypes<1.0.0,>=0.5.1 (from tensorflow->-r requirements.txt (line 6))
+  Using cached ml_dtypes-0.5.4-cp313-cp313-win_amd64.whl.metadata (9.2 kB)
+Collecting charset_normalizer<4,>=2 (from requests>=2.27.1->deepface->-r requirements.txt (line 2))
+  Using cached charset_normalizer-3.4.7-cp313-cp313-win_amd64.whl.metadata (41 kB)
+Collecting idna<4,>=2.5 (from requests>=2.27.1->deepface->-r requirements.txt (line 2))
+  Downloading idna-3.18-py3-none-any.whl.metadata (6.1 kB)
+Collecting urllib3<3,>=1.26 (from requests>=2.27.1->deepface->-r requirements.txt (line 2))
+  Downloading urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests>=2.27.1->deepface->-r requirements.txt (line 2))
+  Downloading certifi-2026.5.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting wheel<1.0,>=0.23.0 (from astunparse>=1.6.0->tensorflow->-r requirements.txt (line 6))
+  Using cached wheel-0.47.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting colorama (from click>=8.1.3->Flask==3.1.1->-r requirements.txt (line 1))
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting beautifulsoup4 (from gdown>=3.10.1->deepface->-r requirements.txt (line 2))
+  Using cached beautifulsoup4-4.14.3-py3-none-any.whl.metadata (3.8 kB)
+Collecting filelock (from gdown>=3.10.1->deepface->-r requirements.txt (line 2))
+  Downloading filelock-3.29.1-py3-none-any.whl.metadata (2.0 kB)
+Collecting rich (from keras>=2.2.0->deepface->-r requirements.txt (line 2))
+  Using cached rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting namex (from keras>=2.2.0->deepface->-r requirements.txt (line 2))
+  Using cached namex-0.1.0-py3-none-any.whl.metadata (322 bytes)
+Collecting optree (from keras>=2.2.0->deepface->-r requirements.txt (line 2))
+  Using cached optree-0.19.1-cp313-cp313-win_amd64.whl.metadata (32 kB)
+Collecting lightecc (from lightdsa>=0.0.3->deepface->-r requirements.txt (line 2))
+  Using cached lightecc-0.0.6-py3-none-any.whl.metadata (14 kB)
+Collecting sympy (from lightdsa>=0.0.3->deepface->-r requirements.txt (line2))
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting joblib>=1.4.2 (from mtcnn>=0.1.0->deepface->-r requirements.txt (line 2))
+  Using cached joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+Collecting lz4>=4.3.3 (from mtcnn>=0.1.0->deepface->-r requirements.txt (line 2))
+  Using cached lz4-4.4.5-cp313-cp313-win_amd64.whl.metadata (3.9 kB)
+Collecting python-dateutil>=2.8.2 (from pandas>=0.23.4->deepface->-r requirements.txt (line 2))
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting tzdata (from pandas>=0.23.4->deepface->-r requirements.txt (line2))
+  Using cached tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->lightdsa>=0.0.3->deepface->-r requirements.txt (line 2))
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->gdown>=3.10.1->deepface->-r requirements.txt (line 2))
+  Downloading soupsieve-2.8.4-py3-none-any.whl.metadata (4.6 kB)
+Collecting PySocks!=1.5.7,>=1.5.6 (from requests[socks]->gdown>=3.10.1->deepface->-r requirements.txt (line 2))
+  Using cached PySocks-1.7.1-py3-none-any.whl.metadata (13 kB)
+Collecting markdown-it-py>=2.2.0 (from rich->keras>=2.2.0->deepface->-r requirements.txt (line 2))
+  Using cached markdown_it_py-4.2.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich->keras>=2.2.0->deepface->-r requirements.txt (line 2))
+  Using cached pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->keras>=2.2.0->deepface->-r requirements.txt (line 2))
+  Using cached mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading flask-3.1.1-py3-none-any.whl (103 kB)
+Using cached deepface-0.0.100-py3-none-any.whl (170 kB)
+Using cached opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl (40.2 MB)
+Downloading numpy-2.4.6-cp313-cp313-win_amd64.whl (12.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 7.1 MB/s  0:00:01
+Using cached pillow-12.2.0-cp313-cp313-win_amd64.whl (7.1 MB)
+Using cached tensorflow-2.21.0-cp313-cp313-win_amd64.whl (351.2 MB)
+Downloading grpcio-1.81.0-cp313-cp313-win_amd64.whl (4.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 7.7 MB/s  0:00:00
+Using cached h5py-3.14.0-cp313-cp313-win_amd64.whl (2.9 MB)
+Using cached ml_dtypes-0.5.4-cp313-cp313-win_amd64.whl (212 kB)
+Downloading protobuf-7.35.0-cp310-abi3-win_amd64.whl (439 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached charset_normalizer-3.4.7-cp313-cp313-win_amd64.whl (158 kB)
+Downloading idna-3.18-py3-none-any.whl (65 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Downloading urllib3-2.7.0-py3-none-any.whl (131 kB)
+Downloading tf_keras-2.21.0-py3-none-any.whl (1.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.7/1.7 MB 7.6 MB/s  0:00:00
+Using cached absl_py-2.4.0-py3-none-any.whl (135 kB)
+Using cached astunparse-1.6.3-py2.py3-none-any.whl (12 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Using cached wheel-0.47.0-py3-none-any.whl (32 kB)
+Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading certifi-2026.5.20-py3-none-any.whl (134 kB)
+Downloading click-8.4.1-py3-none-any.whl (116 kB)
+Using cached fire-0.7.1-py3-none-any.whl (115 kB)
+Using cached flask_cors-6.0.2-py3-none-any.whl (13 kB)
+Using cached flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Using cached gast-0.7.0-py3-none-any.whl (22 kB)
+Downloading gdown-6.1.0-py3-none-any.whl (19 kB)
+Using cached google_pasta-0.2.0-py3-none-any.whl (57 kB)
+Using cached gunicorn-26.0.0-py3-none-any.whl (212 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached keras-3.14.1-py3-none-any.whl (1.6 MB)
+Using cached libclang-18.1.1-py2.py3-none-win_amd64.whl (26.4 MB)
+Using cached lightdsa-0.0.3-py3-none-any.whl (17 kB)
+Using cached lightphe-0.0.25-py3-none-any.whl (70 kB)
+Using cached lightecc-0.0.6-py3-none-any.whl (51 kB)
+Using cached markupsafe-3.0.3-cp313-cp313-win_amd64.whl (15 kB)
+Using cached mtcnn-1.0.0-py3-none-any.whl (1.9 MB)
+Using cached joblib-1.5.3-py3-none-any.whl (309 kB)
+Using cached lz4-4.4.5-cp313-cp313-win_amd64.whl (99 kB)
+Using cached opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+Using cached packaging-26.2-py3-none-any.whl (100 kB)
+Using cached pandas-3.0.3-cp313-cp313-win_amd64.whl (9.8 MB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached python_dotenv-1.2.2-py3-none-any.whl (22 kB)
+Downloading retina_face-0.0.18-py3-none-any.whl (24 kB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Using cached termcolor-3.3.0-py3-none-any.whl (7.7 kB)
+Using cached tqdm-4.67.3-py3-none-any.whl (78 kB)
+Using cached werkzeug-3.1.8-py3-none-any.whl (226 kB)
+Downloading wrapt-2.2.1-cp313-cp313-win_amd64.whl (80 kB)
+Using cached beautifulsoup4-4.14.3-py3-none-any.whl (107 kB)
+Downloading soupsieve-2.8.4-py3-none-any.whl (37 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading filelock-3.29.1-py3-none-any.whl (40 kB)
+Using cached namex-0.1.0-py3-none-any.whl (5.9 kB)
+Using cached optree-0.19.1-cp313-cp313-win_amd64.whl (343 kB)
+Using cached PySocks-1.7.1-py3-none-any.whl (16 kB)
+Using cached rich-15.0.0-py3-none-any.whl (310 kB)
+Using cached pygments-2.20.0-py3-none-any.whl (1.2 MB)
+Using cached markdown_it_py-4.2.0-py3-none-any.whl (91 kB)
+Using cached mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Using cached setuptools-82.0.1-py3-none-any.whl (1.0 MB)
+Using cached tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Installing collected packages: namex, mpmath, libclang, flatbuffers, wrapt,urllib3, tzdata, typing_extensions, termcolor, sympy, soupsieve, six, setuptools, python-dotenv, PySocks, pygments, protobuf, Pillow, packaging, opt_einsum, numpy, mdurl, markupsafe, lz4, joblib, itsdangerous, idna, gast, filelock, colorama, charset_normalizer, certifi, blinker, absl-py, wheel, werkzeug, tqdm, requests, python-dateutil, optree, opencv-python, mtcnn, ml_dtypes,markdown-it-py, jinja2, h5py, gunicorn, grpcio, google_pasta, fire, click, beautifulsoup4, rich, pandas, lightecc, Flask, astunparse, lightphe, lightdsa, keras, gdown, flask-cors, tensorflow, tf-keras, retina-face, deepface
+Successfully installed Flask-3.1.1 Pillow-12.2.0 PySocks-1.7.1 absl-py-2.4.0 astunparse-1.6.3 beautifulsoup4-4.14.3 blinker-1.9.0 certifi-2026.5.20 charset_normalizer-3.4.7 click-8.4.1 colorama-0.4.6 deepface-0.0.100 filelock-3.29.1 fire-0.7.1 flask-cors-6.0.2 flatbuffers-25.12.19 gast-0.7.0 gdown-6.1.0 google_pasta-0.2.0 grpcio-1.81.0 gunicorn-26.0.0 h5py-3.14.0 idna-3.18 itsdangerous-2.2.0 jinja2-3.1.6 joblib-1.5.3 keras-3.14.1 libclang-18.1.1 lightdsa-0.0.3 lightecc-0.0.6 lightphe-0.0.25 lz4-4.4.5 markdown-it-py-4.2.0 markupsafe-3.0.3 mdurl-0.1.2 ml_dtypes-0.5.4 mpmath-1.3.0 mtcnn-1.0.0 namex-0.1.0 numpy-2.4.6 opencv-python-4.13.0.92 opt_einsum-3.4.0 optree-0.19.1 packaging-26.2 pandas-3.0.3 protobuf-7.35.0 pygments-2.20.0 python-dateutil-2.9.0.post0 python-dotenv-1.2.2 requests-2.34.2 retina-face-0.0.18 rich-15.0.0 setuptools-82.0.1 six-1.17.0 soupsieve-2.8.4 sympy-1.14.0 tensorflow-2.21.0 termcolor-3.3.0 tf-keras-2.21.0 tqdm-4.67.3 typing_extensions-4.15.0 tzdata-2026.2 urllib3-2.7.0 werkzeug-3.1.8 wheel-0.47.0 wrapt-2.2.1
+
+[notice] A new release of pip is available: 26.0.1 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+(venv) C:\Users\user\Desktop\moodsyncAI2> python.exe -m pip install --upgrade pip
+Requirement already satisfied: pip in .\venv\Lib\site-packages (26.0.1)
+Collecting pip
+  Downloading pip-26.1.2-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.1.2-py3-none-any.whl (1.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 1.7 MB/s  0:00:01
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.0.1
+    Uninstalling pip-26.0.1:
+      Successfully uninstalled pip-26.0.1
+Successfully installed pip-26.1.2
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>python app.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504236.116275   21816 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504281.882232   21816 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+26-06-03 22:01:55 - Directory C:\Users\user\.deepface has been created
+26-06-03 22:01:55 - Directory C:\Users\user\.deepface\weights has been created
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.249.178.114:5000
+Press CTRL+C to quit
+ * Restarting with stat
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504317.756685   14900 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504320.958383   14900 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Debugger is active!
+ * Debugger PIN: 292-918-557
+127.0.0.1 - - [03/Jun/2026 22:02:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:02:28] "GET /static/js/script.js HTTP/1.1" 404 -
+127.0.0.1 - - [03/Jun/2026 22:02:28] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:02:29] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [03/Jun/2026 22:02:59] "GET /history HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:02:59] "GET /history-data HTTP/1.1" 200 -
+10.249.178.114 - - [03/Jun/2026 22:03:45] "GET / HTTP/1.1" 200 -
+10.249.178.114 - - [03/Jun/2026 22:03:45] "GET /static/css/style.css HTTP/1.1" 200 -
+10.249.178.114 - - [03/Jun/2026 22:03:45] "GET /static/js/script.js HTTP/1.1" 404 -
+10.249.178.114 - - [03/Jun/2026 22:03:46] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [03/Jun/2026 22:04:01] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:04:01] "GET /static/js/script.js HTTP/1.1" 404 -
+127.0.0.1 - - [03/Jun/2026 22:04:01] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:05:49] "GET /static/js/script.js HTTP/1.1" 404 -
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>
+(venv) C:\Users\user\Desktop\moodsyncAI2>python app.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504713.078374   18348 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504715.314439   18348 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.249.178.114:5000
+Press CTRL+C to quit
+ * Restarting with stat
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504719.143506   16008 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780504721.485881   16008 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Debugger is active!
+ * Debugger PIN: 292-918-557
+127.0.0.1 - - [03/Jun/2026 22:08:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:08:48] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:08:48] "GET /static/js/script.js HTTP/1.1" 200 -
+26-06-03 22:09:00 - 🔗 facial_expression_model_weights.h5 will be downloaded from https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5 to C:\Users\user\.deepface\weights\facial_expression_model_weights.h5...
+26-06-03 22:09:00 - 🔗 facial_expression_model_weights.h5 will be downloaded from https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5 to C:\Users\user\.deepface\weights\facial_expression_model_weights.h5...
+Downloading...
+From: https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5
+To: C:\Users\user\.deepface\weights\facial_expression_model_weights.h5
+  0%|                                                   | 0.00/5.98M [00:00<?, ?B/s]Downloading...
+From: https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5
+To: C:\Users\user\.deepface\weights\facial_expression_model_weights.h5
+   26-06-03 22:09:04 - 🔗 facial_expression_model_weights.h5 will be downloaded from https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5 to C:\Users\user\.deepface\weights\facial_expression_model_weights.h5...
+ 53%|███████████████████████████████████████████████████████████▉                                           | 3.15M/5.98M [00:03<00:03, 876kB/s]Downloading...███████████████████████████████▉                                               | 2.10M/5.98M [00:03<00:05, 696kB/s]
+From: https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5
+To: C:\Users\user\.deepface\weights\facial_expression_model_weights.h5
+ 61%|█████████████████████████████████████████████████████████████████████▉                                           | 3.67M/5.98M [00:04<00:02, 777kB/s]26-06-03 22:09:08 - 🔗 facial_expression_model_weights.h5 will be downloaded from https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5 to C:\Users\user\.deepface\weights\facial_expression_model_weights.h5...                            | 0.00/5.98M [00:00<?, ?B/s]
+26-06-03 22:09:09 - 🔗 facial_expression_model_weights.h5 will be downloaded from https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5 to C:\Users\user\.deepface\weights\facial_expression_model_weights.h5...
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 5.98M/5.98M [00:07<00:00, 797kB/s]
+ 70%|███████████████████████████████████████████████████████████████████████████████▉                                  | 4.19M/5.98M [00:06<00:03, 573kB/s]127.0.0.1 - - [03/Jun/2026 22:09:11] "POST /detect HTTP/1.1" 500 -███████████████████████████████████████▉              | 5.24M/5.98M [00:07<00:00, 797kB/s]
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 5.98M/5.98M [00:08<00:00, 722kB/s]
+127.0.0.1 - - [03/Jun/2026 22:09:12] "POST /detect HTTP/1.1" 500 -████████████████████████████████████████████████▉    | 5.77M/5.98M [00:08<00:00, 923kB/s]
+ 26%|█████████████████████████████▉                                           | 1.57M/5.98M [00:04<00:10, 416kB/s]Downloading...
+From: https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5            | 2.10M/5.98M [00:05<00:07, 540kB/s]
+To: C:\Users\user\.deepface\weights\facial_expression_model_weights.h5
+  0%|                                                   | 0.00/5.98M [00:00<?, ?B/s]Downloading...
+From: https://github.com/serengil/deepface_models/releases/download/v1.0/facial_expression_model_weights.h5            | 2.62M/5.98M [00:05<00:04, 753kB/s]
+To: C:\Users\user\.deepface\weights\facial_expression_model_weights.h5
+   127.0.0.1 - - [03/Jun/2026 22:09:13] "POST /detect HTTP/1.1" 500 -                                                       | 0.00/5.98M [00:00<?, ?B/s]
+ 26%|█████████████████████████████▉                                           | 1.57M/5.98M [00:02<00:07, 614kB/s]127.0.0.1 - - [03/Jun/2026 22:09:16] "POST /detect HTTP/1.1" 500 -                                               | 1.57M/5.98M [00:02<00:07, 625kB/s]
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 5.98M/5.98M [00:09<00:00, 648kB/s]
+127.0.0.1 - - [03/Jun/2026 22:09:17] "POST /detect HTTP/1.1" 500 -                                           | 2.10M/5.98M [00:03<00:06, 635kB/s]
+ 53%|███████████████████████████████████████████████████████████▉                                           | 3.15M/5.98M [00:04<00:03, 771kB/s]127.0.0.1 - - [03/Jun/2026 22:09:17] "POST /detect HTTP/1.1" 500 -                                               | 3.15M/5.98M [00:04<00:03, 902kB/s]
+ 61%|█████████████████████████████████████████████████████████████████████▉                                           | 3.67M/5.98M [00:05<00:03, 751kB/s]Premature end of JPEG file███████████████████████████████████████████████████████████▎                                 | 4.19M/5.98M [00:05<00:01, 1.03MB/s]
+127.0.0.1 - - [03/Jun/2026 22:09:18] "POST /detect HTTP/1.1" 500 -
+ 70%|███████████████████████████████████████████████████████████████████████████████▉                                  | 4.19M/5.98M [00:06<00:02, 738kB/s]127.0.0.1 - - [03/Jun/2026 22:09:19] "POST /detect HTTP/1.1" 500 -█████████████████████████████▏                       | 4.72M/5.98M [00:05<00:01, 1.08MB/s]
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 5.98M/5.98M [00:06<00:00, 880kB/s]
+127.0.0.1 - - [03/Jun/2026 22:09:20] "POST /detect HTTP/1.1" 500 -████████████████████████████████████████████████████| 5.98M/5.98M [00:06<00:00, 1.14MB/s]
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 5.98M/5.98M [00:07<00:00, 780kB/s]
+127.0.0.1 - - [03/Jun/2026 22:09:20] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:23] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:23] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:28] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:33] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:38] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:41] "GET /history HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:09:41] "GET /history-data HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\app.py", line 156, in history_data
+    return jsonify(history)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bytes is not JSON serializable
+127.0.0.1 - - [03/Jun/2026 22:09:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:09:43] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:09:43] "GET /static/js/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:09:49] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:50] "POST /detect HTTP/1.1" 500 -
+Premature end of JPEG file
+127.0.0.1 - - [03/Jun/2026 22:09:54] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:54] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:57] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:59] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:59] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:09:59] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:00] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:04] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:10] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:15] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:20] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:25] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:30] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:35] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:40] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:45] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:50] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:10:55] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:00] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:05] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:09] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:14] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:19] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:25] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:30] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:35] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:40] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:45] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:50] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:11:55] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:00] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:05] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:10] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:15] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:20] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:25] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:30] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:35] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:40] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:45] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:50] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:12:55] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:13:00] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:13:05] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:13:10] "POST /detect HTTP/1.1" 500 -
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>python app.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780505199.996103   13152 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780505202.654551   13152 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.249.178.114:5000
+Press CTRL+C to quit
+ * Restarting with stat
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780505207.015965    9420 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780505209.444714    9420 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Debugger is active!
+ * Debugger PIN: 292-918-557
+127.0.0.1 - - [03/Jun/2026 22:17:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:17:01] "GET /static/js/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:17:01] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:17:08] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:08] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:11] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:16] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:21] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:26] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:32] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:37] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:42] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:47] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:52] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:17:57] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:02] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:07] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:12] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:17] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:22] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:27] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:32] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:37] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:42] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:47] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:52] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:18:57] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:02] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:07] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:12] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:17] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:22] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:27] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:32] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:37] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:42] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:47] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:52] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:19:57] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:02] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:07] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:12] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:17] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:22] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:27] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:32] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:36] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:41] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:44] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:20:44] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 -
+127.0.0.1 - - [03/Jun/2026 22:20:46] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:51] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:20:56] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:01] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:06] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:12] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:17] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:22] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:27] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:32] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:37] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:42] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:47] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:52] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:21:57] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:22:02] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:22:07] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:22:12] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:22:17] "POST /detect HTTP/1.1" 500 -
+127.0.0.1 - - [03/Jun/2026 22:22:22] "POST /detect HTTP/1.1" 500 -
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>python app.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780505773.320316    5684 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780505775.833974    5684 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\moodsyncAI2\app.py", line 10, in <module>
+    from database import (
+    ...<3 lines>...
+    )
+  File "C:\Users\user\Desktop\moodsyncAI2\database.py", line 34
+    float(confidence)
+         ^
+SyntaxError: invalid syntax
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>python app.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506068.075079   13616 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506070.794239   13616 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.249.178.114:5000
+Press CTRL+C to quit
+ * Restarting with stat
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506075.119735   19792 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506077.574672   19792 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Debugger is active!
+ * Debugger PIN: 292-918-557
+127.0.0.1 - - [03/Jun/2026 22:31:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:31:27] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:31:27] "GET /static/js/script.js HTTP/1.1" 304 -
+
+DeepFace Result:
+
+DeepFace Result:{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:34] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:31:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:38] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:43] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:48] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:53] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:54] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:58] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:31:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:01] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:02] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:03] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:04] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:05] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:08] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:12] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:17] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:23] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:27] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:32] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 0, 'error': 'list indices must be integers or slices, not str'}
+127.0.0.1 - - [03/Jun/2026 22:32:38] "POST /detect HTTP/1.1" 200 -
+ * Detected change in 'C:\\Users\\user\\Desktop\\moodsyncAI2\\emotion_detector.py', reloading
+ * Restarting with stat
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506282.274393   13772 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506284.450377   13772 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\moodsyncAI2\app.py", line 8, in <module>
+    from emotion_detector import EmotionDetector
+  File "C:\Users\user\Desktop\moodsyncAI2\emotion_detector.py", line 1, in <module>
+    from deepface import DeepFace
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\deepface\DeepFace.py", line 15, in <module>
+    import tensorflow as tf
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tensorflow\__init__.py", line 467, in <module>
+    importlib.import_module("tf_keras.src.optimizers")
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\__init__.py", line 3, in <module>
+    from tf_keras import __internal__
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\__internal__\__init__.py", line 3, in <module>
+    from tf_keras.__internal__ import backend
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\__internal__\backend\__init__.py", line 3, in <module>
+    from tf_keras.src.backend import _initialize_variables as initialize_variables
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\__init__.py", line 21, in <module>
+    from tf_keras.src import applications
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\applications\__init__.py", line 18, in <module>
+    from tf_keras.src.applications.convnext import ConvNeXtBase
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\applications\convnext.py", line 30, in <module>
+    from tf_keras.src import layers
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\layers\__init__.py", line 43, in <module>
+    from tf_keras.src.layers.convolutional.conv1d import Conv1D
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\layers\convolutional\__init__.py", line 50, in <module>
+    from tf_keras.src.layers.pooling.average_pooling1d import AveragePooling1D
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\layers\pooling\__init__.py", line 30, in <module>
+    from tf_keras.src.layers.pooling.global_average_pooling2d import (
+        GlobalAveragePooling2D,
+    )
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1019, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1109, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1232, in path_stats
+  File "<frozen importlib._bootstrap_external>", line 152, in _path_stat
+KeyboardInterrupt
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>python app.py
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506290.571949    7044 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506292.831814    7044 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Serving Flask app 'app'
+ * Debug mode: on
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.249.178.114:5000
+Press CTRL+C to quit
+ * Restarting with stat
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506296.544438   15504 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1780506298.662994   15504 port.cc:153] oneDNN custom operationsare on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+ * Debugger is active!
+ * Debugger PIN: 292-918-557
+127.0.0.1 - - [03/Jun/2026 22:35:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:35:04] "GET /static/js/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:35:04] "GET /static/css/style.css HTTP/1.1" 304 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.90132904052734}
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 98.61590576171875}
+127.0.0.1 - - [03/Jun/2026 22:35:09] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:35:09] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 75.06982421875}
+127.0.0.1 - - [03/Jun/2026 22:35:14] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 87.45904541015625}
+127.0.0.1 - - [03/Jun/2026 22:35:19] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 99.8855972290039}
+127.0.0.1 - - [03/Jun/2026 22:35:24] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 98.52383422851562}
+127.0.0.1 - - [03/Jun/2026 22:35:29] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 69.62046813964844}
+127.0.0.1 - - [03/Jun/2026 22:35:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 99.9039306640625}
+127.0.0.1 - - [03/Jun/2026 22:35:39] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 43.4094123840332}
+127.0.0.1 - - [03/Jun/2026 22:35:44] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 98.82530212402344}
+127.0.0.1 - - [03/Jun/2026 22:35:49] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 96.42256927490234}
+127.0.0.1 - - [03/Jun/2026 22:35:54] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 58.69633102416992}
+127.0.0.1 - - [03/Jun/2026 22:35:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 86.72989654541016}
+127.0.0.1 - - [03/Jun/2026 22:36:04] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.65392303466797}
+127.0.0.1 - - [03/Jun/2026 22:36:09] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 71.58744049072266}
+127.0.0.1 - - [03/Jun/2026 22:36:14] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 97.77035522460938}
+127.0.0.1 - - [03/Jun/2026 22:36:19] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 91.638916015625}
+127.0.0.1 - - [03/Jun/2026 22:36:24] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 99.9923324584961}
+127.0.0.1 - - [03/Jun/2026 22:36:29] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'angry', 'confidence': 96.08756256103516}
+127.0.0.1 - - [03/Jun/2026 22:36:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 62.64683532714844}
+127.0.0.1 - - [03/Jun/2026 22:36:39] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 95.52075958251953}
+127.0.0.1 - - [03/Jun/2026 22:36:44] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 99.9442367553711}
+127.0.0.1 - - [03/Jun/2026 22:36:49] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 93.11654663085938}
+127.0.0.1 - - [03/Jun/2026 22:36:54] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'angry', 'confidence': 41.59899139404297}
+127.0.0.1 - - [03/Jun/2026 22:36:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 42.00830078125}
+127.0.0.1 - - [03/Jun/2026 22:37:04] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 69.86978912353516}
+127.0.0.1 - - [03/Jun/2026 22:37:09] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 45.9056510925293}
+127.0.0.1 - - [03/Jun/2026 22:37:14] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 37.753787994384766}
+127.0.0.1 - - [03/Jun/2026 22:37:19] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 88.39198303222656}
+127.0.0.1 - - [03/Jun/2026 22:37:24] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 77.24500274658203}
+127.0.0.1 - - [03/Jun/2026 22:37:29] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 97.71965789794922}
+127.0.0.1 - - [03/Jun/2026 22:37:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 67.3953628540039}
+127.0.0.1 - - [03/Jun/2026 22:37:39] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 85.71443176269531}
+127.0.0.1 - - [03/Jun/2026 22:37:44] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 93.838623046875}
+127.0.0.1 - - [03/Jun/2026 22:37:49] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 98.73560333251953}
+127.0.0.1 - - [03/Jun/2026 22:37:54] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 62.9621696472168}
+127.0.0.1 - - [03/Jun/2026 22:37:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.36418914794922}
+127.0.0.1 - - [03/Jun/2026 22:38:04] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.60372161865234}
+127.0.0.1 - - [03/Jun/2026 22:38:09] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 44.006412506103516}
+127.0.0.1 - - [03/Jun/2026 22:38:14] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 92.9690933227539}
+127.0.0.1 - - [03/Jun/2026 22:38:19] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 49.82304382324219}
+127.0.0.1 - - [03/Jun/2026 22:38:24] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 79.21923828125}
+127.0.0.1 - - [03/Jun/2026 22:38:29] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 59.76967239379883}
+127.0.0.1 - - [03/Jun/2026 22:38:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 99.0651626586914}
+127.0.0.1 - - [03/Jun/2026 22:38:39] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'angry', 'confidence': 44.3098030090332}
+127.0.0.1 - - [03/Jun/2026 22:38:44] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 66.07723236083984}
+127.0.0.1 - - [03/Jun/2026 22:38:49] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 50.296627044677734}
+127.0.0.1 - - [03/Jun/2026 22:38:54] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 91.40682220458984}
+127.0.0.1 - - [03/Jun/2026 22:38:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.37002563476562}
+127.0.0.1 - - [03/Jun/2026 22:39:04] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 99.98271179199219}
+127.0.0.1 - - [03/Jun/2026 22:39:09] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 32.54948425292969}
+127.0.0.1 - - [03/Jun/2026 22:39:14] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 55.36115264892578}
+127.0.0.1 - - [03/Jun/2026 22:39:19] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 91.27584838867188}
+127.0.0.1 - - [03/Jun/2026 22:39:24] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 89.03106689453125}
+127.0.0.1 - - [03/Jun/2026 22:39:29] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 96.13516998291016}
+127.0.0.1 - - [03/Jun/2026 22:39:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 61.88107681274414}
+127.0.0.1 - - [03/Jun/2026 22:39:39] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 33.797462463378906}
+127.0.0.1 - - [03/Jun/2026 22:39:44] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 99.99737548828125}
+127.0.0.1 - - [03/Jun/2026 22:39:49] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 81.78821563720703}
+127.0.0.1 - - [03/Jun/2026 22:39:54] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 80.218017578125}
+127.0.0.1 - - [03/Jun/2026 22:39:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 52.92610168457031}
+127.0.0.1 - - [03/Jun/2026 22:40:04] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 98.20741271972656}
+127.0.0.1 - - [03/Jun/2026 22:40:09] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 49.92003631591797}
+127.0.0.1 - - [03/Jun/2026 22:40:14] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.97760772705078}
+127.0.0.1 - - [03/Jun/2026 22:40:19] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 99.83099365234375}
+127.0.0.1 - - [03/Jun/2026 22:40:24] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 60.20424270629883}
+127.0.0.1 - - [03/Jun/2026 22:40:29] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 76.33349609375}
+127.0.0.1 - - [03/Jun/2026 22:40:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 94.01581573486328}
+127.0.0.1 - - [03/Jun/2026 22:40:39] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 98.5103759765625}
+127.0.0.1 - - [03/Jun/2026 22:40:44] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.77854919433594}
+127.0.0.1 - - [03/Jun/2026 22:40:44] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.5911865234375}
+127.0.0.1 - - [03/Jun/2026 22:40:46] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 89.1316146850586}
+127.0.0.1 - - [03/Jun/2026 22:40:49] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'angry', 'confidence': 78.92915344238281}
+127.0.0.1 - - [03/Jun/2026 22:40:54] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 89.14554595947266}
+127.0.0.1 - - [03/Jun/2026 22:40:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 46.34030532836914}
+127.0.0.1 - - [03/Jun/2026 22:41:04] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 46.213321685791016}
+127.0.0.1 - - [03/Jun/2026 22:41:09] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 93.66512298583984}
+127.0.0.1 - - [03/Jun/2026 22:41:14] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 97.69620513916016}
+127.0.0.1 - - [03/Jun/2026 22:41:18] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'surprise', 'confidence': 50.925411224365234}
+127.0.0.1 - - [03/Jun/2026 22:41:19] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 82.95684814453125}
+127.0.0.1 - - [03/Jun/2026 22:41:23] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 88.10990142822266}
+127.0.0.1 - - [03/Jun/2026 22:41:24] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 94.14540100097656}
+127.0.0.1 - - [03/Jun/2026 22:41:26] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'surprise', 'confidence': 57.86283493041992}
+127.0.0.1 - - [03/Jun/2026 22:41:29] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 64.64169311523438}
+127.0.0.1 - - [03/Jun/2026 22:41:34] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 97.57854461669922}
+127.0.0.1 - - [03/Jun/2026 22:41:39] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 80.18154907226562}
+127.0.0.1 - - [03/Jun/2026 22:42:00] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 96.78238677978516}
+127.0.0.1 - - [03/Jun/2026 22:42:05] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 81.96493530273438}
+127.0.0.1 - - [03/Jun/2026 22:42:10] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 83.43708801269531}
+127.0.0.1 - - [03/Jun/2026 22:42:15] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 47.53671646118164}
+127.0.0.1 - - [03/Jun/2026 22:42:20] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 71.04117584228516}
+127.0.0.1 - - [03/Jun/2026 22:42:25] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 80.72232055664062}
+127.0.0.1 - - [03/Jun/2026 22:42:30] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 47.674842834472656}
+127.0.0.1 - - [03/Jun/2026 22:42:35] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 91.46578979492188}
+127.0.0.1 - - [03/Jun/2026 22:42:40] "POST /detect HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:42:44] "GET /history HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:42:44] "GET /history-data HTTP/1.1" 500 -
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 1536, in __call__
+    return self.wsgi_app(environ, start_response)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 1514, in wsgi_app
+    response = self.handle_exception(e)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\app.py", line 185, in history_data
+    return jsonify(history)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\__init__.py", line 170, in jsonify
+    return current_app.json.response(*args, **kwargs)  # type: ignore[return-value]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\provider.py", line 214, in response
+    f"{self.dumps(obj, **dump_args)}\n", mimetype=self.mimetype
+       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\provider.py", line 179, in dumps
+    return json.dumps(obj, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3568.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\user\Desktop\moodsyncAI2\venv\Lib\site-packages\flask\json\provider.py", line 121, in _default
+    raise TypeError(f"Object of type {type(o).__name__} is not JSON serializable")
+TypeError: Object of type bytes is not JSON serializable
+127.0.0.1 - - [03/Jun/2026 22:42:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Jun/2026 22:42:49] "GET /static/js/script.js HTTP/1.1" 304 -
+127.0.0.1 - - [03/Jun/2026 22:42:49] "GET /static/css/style.css HTTP/1.1" 304 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 92.88981628417969}
+127.0.0.1 - - [03/Jun/2026 22:43:16] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 49.87029266357422}
+127.0.0.1 - - [03/Jun/2026 22:43:21] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 87.14404296875}
+127.0.0.1 - - [03/Jun/2026 22:43:26] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 63.77279281616211}
+127.0.0.1 - - [03/Jun/2026 22:43:31] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 75.69710540771484}
+127.0.0.1 - - [03/Jun/2026 22:43:36] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 65.14128875732422}
+127.0.0.1 - - [03/Jun/2026 22:43:41] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 49.918907165527344}
+127.0.0.1 - - [03/Jun/2026 22:43:46] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'sad', 'confidence': 45.81790542602539}
+127.0.0.1 - - [03/Jun/2026 22:43:50] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'fear', 'confidence': 88.5636215209961}
+127.0.0.1 - - [03/Jun/2026 22:43:55] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'happy', 'confidence': 65.88312530517578}
+127.0.0.1 - - [03/Jun/2026 22:43:59] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'surprise', 'confidence': 65.54811096191406}
+127.0.0.1 - - [03/Jun/2026 22:44:00] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 99.05828094482422}
+127.0.0.1 - - [03/Jun/2026 22:44:05] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 89.47019958496094}
+127.0.0.1 - - [03/Jun/2026 22:44:10] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 97.72280883789062}
+127.0.0.1 - - [03/Jun/2026 22:44:15] "POST /detect HTTP/1.1" 200 -
+
+DeepFace Result:
+{'emotion': 'neutral', 'confidence': 97.84870147705078}
+127.0.0.1 - - [03/Jun/2026 22:44:21] "POST /detect HTTP/1.1" 200 -
+
+(venv) C:\Users\user\Desktop\moodsyncAI2>
